@@ -1,11 +1,139 @@
 {
-  "date_ist": "24-Nov-2026",
-  "updated_ist": "24-Nov-2026 03:31:11 AM",
+  "date_ist": "25-Nov-2026",
+  "updated_ist": "25-Nov-2026 02:08:47 AM",
   "timezone": "Asia/Kolkata",
   "universe_size": 208,
-  "available": 1,
-  "eligible_open_low": 0,
-  "eligible_open_high": 0,
-  "gainers": [],
-  "losers": []
+  "available": 208,
+  "eligible_open_low": 4,
+  "eligible_open_high": 15,
+  "gainers": [
+    {
+      "symbol": "KALYANKJIL",
+      "change_pct": 2.22,
+      "open": 640.1,
+      "high": 670.9,
+      "low": 640.1,
+      "cmp": 652.9,
+      "volume": 19573578
+    },
+    {
+      "symbol": "TECHM",
+      "change_pct": 1.79,
+      "open": 1757.0,
+      "high": 1808.7,
+      "low": 1757.0,
+      "cmp": 1777.5,
+      "volume": 3180662
+    },
+    {
+      "symbol": "DABUR",
+      "change_pct": 1.5,
+      "open": 393.95,
+      "high": 403.0,
+      "low": 393.95,
+      "cmp": 399.0,
+      "volume": 6624301
+    },
+    {
+      "symbol": "LTM",
+      "change_pct": 1.17,
+      "open": 4185.1,
+      "high": 4287.4,
+      "low": 4185.1,
+      "cmp": 4215.0,
+      "volume": 434471
+    }
+  ],
+  "losers": [
+    {
+      "symbol": "INDUSINDBK",
+      "change_pct": -3.99,
+      "open": 1004.6,
+      "high": 1004.6,
+      "low": 961.9,
+      "cmp": 963.0,
+      "volume": 3960049
+    },
+    {
+      "symbol": "AXISBANK",
+      "change_pct": -3.97,
+      "open": 1458.9,
+      "high": 1458.9,
+      "low": 1388.6,
+      "cmp": 1388.6,
+      "volume": 10853616
+    },
+    {
+      "symbol": "ASHOKLEY",
+      "change_pct": -2.85,
+      "open": 165.0,
+      "high": 165.0,
+      "low": 158.7,
+      "cmp": 158.7,
+      "volume": 19748864
+    },
+    {
+      "symbol": "ULTRACEMCO",
+      "change_pct": -2.23,
+      "open": 12988.0,
+      "high": 12988.0,
+      "low": 12612.0,
+      "cmp": 12650.0,
+      "volume": 227120
+    },
+    {
+      "symbol": "JSWSTEEL",
+      "change_pct": -1.88,
+      "open": 1332.5,
+      "high": 1332.5,
+      "low": 1302.1,
+      "cmp": 1311.9,
+      "volume": 3255627
+    },
+    {
+      "symbol": "POLYCAB",
+      "change_pct": -1.85,
+      "open": 7567.0,
+      "high": 7567.0,
+      "low": 7401.0,
+      "cmp": 7430.0,
+      "volume": 513154
+    },
+    {
+      "symbol": "POWERGRID",
+      "change_pct": -1.54,
+      "open": 272.95,
+      "high": 272.95,
+      "low": 264.0,
+      "cmp": 264.85,
+      "volume": 12945265
+    },
+    {
+      "symbol": "TVSMOTOR",
+      "change_pct": -1.35,
+      "open": 4624.9,
+      "high": 4624.9,
+      "low": 4520.0,
+      "cmp": 4528.2,
+      "volume": 671218
+    },
+    {
+      "symbol": "SHREECEM",
+      "change_pct": -1.28,
+      "open": 25675.0,
+      "high": 25675.0,
+      "low": 24950.0,
+      "cmp": 25150.0,
+      "volume": 11626
+    },
+    {
+      "symbol": "BOSCHLTD",
+      "change_pct": -1.13,
+      "open": 49620.0,
+      "high": 49620.0,
+      "low": 48635.0,
+      "cmp": 48800.0,
+      "volume": 22714
+    }
+  ]
 }
