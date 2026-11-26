@@ -1,11 +1,21 @@
 {
-  "date_ist": "26-Nov-2026",
-  "updated_ist": "26-Nov-2026 01:24:54 AM",
+  "date_ist": "27-Nov-2026",
+  "updated_ist": "27-Nov-2026 01:05:59 AM",
   "timezone": "Asia/Kolkata",
   "universe_size": 208,
   "available": 1,
-  "eligible_open_low": 0,
+  "eligible_open_low": 1,
   "eligible_open_high": 0,
-  "gainers": [],
+  "gainers": [
+    {
+      "symbol": "ICICIPRULI",
+      "change_pct": 1.94,
+      "open": 466.65,
+      "high": 491.5,
+      "low": 466.65,
+      "cmp": 474.0,
+      "volume": 2734984
+    }
+  ],
   "losers": []
 }
