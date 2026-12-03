@@ -1,130 +1,148 @@
 {
-  "date_ist": "02-Dec-2026",
-  "updated_ist": "02-Dec-2026 01:26:52 PM",
+  "date_ist": "03-Dec-2026",
+  "updated_ist": "03-Dec-2026 06:04:12 PM",
   "timezone": "Asia/Kolkata",
   "universe_size": 208,
-  "available": 207,
-  "eligible_open_low": 3,
-  "eligible_open_high": 26,
+  "available": 208,
+  "eligible_open_low": 5,
+  "eligible_open_high": 15,
   "gainers": [
     {
-      "symbol": "ICICIPRULI",
-      "change_pct": 5.21,
-      "open": 469.05,
-      "high": 492.4,
-      "low": 469.05,
-      "cmp": 492.4,
-      "volume": 2059315
+      "symbol": "KAYNES",
+      "change_pct": 8.65,
+      "open": 2725.0,
+      "high": 2967.0,
+      "low": 2725.0,
+      "cmp": 2940.0,
+      "volume": 4492083
     },
     {
-      "symbol": "HINDALCO",
-      "change_pct": 0.35,
-      "open": 907.5,
-      "high": 929.0,
-      "low": 907.5,
-      "cmp": 913.5,
-      "volume": 5069214
+      "symbol": "FORTIS",
+      "change_pct": 8.28,
+      "open": 810.0,
+      "high": 880.5,
+      "low": 810.0,
+      "cmp": 872.75,
+      "volume": 7262349
     },
     {
-      "symbol": "SAIL",
-      "change_pct": -0.48,
-      "open": 160.15,
-      "high": 162.59,
-      "low": 160.15,
-      "cmp": 161.48,
-      "volume": 3578182
+      "symbol": "DRREDDY",
+      "change_pct": 2.87,
+      "open": 1369.0,
+      "high": 1405.0,
+      "low": 1369.0,
+      "cmp": 1405.0,
+      "volume": 2537859
+    },
+    {
+      "symbol": "MAZDOCK",
+      "change_pct": 2.05,
+      "open": 1914.8,
+      "high": 1970.5,
+      "low": 1914.8,
+      "cmp": 1946.0,
+      "volume": 1449661
+    },
+    {
+      "symbol": "CGPOWER",
+      "change_pct": 1.28,
+      "open": 818.0,
+      "high": 834.4,
+      "low": 818.0,
+      "cmp": 828.45,
+      "volume": 3503044
     }
   ],
   "losers": [
     {
-      "symbol": "BAJAJHLDNG",
-      "change_pct": -3.61,
-      "open": 12749.0,
-      "high": 12749.0,
-      "low": 12062.0,
-      "cmp": 12192.0,
-      "volume": 66924
+      "symbol": "APLAPOLLO",
+      "change_pct": -2.78,
+      "open": 1635.0,
+      "high": 1635.0,
+      "low": 1575.0,
+      "cmp": 1575.0,
+      "volume": 4029274
     },
     {
-      "symbol": "NAUKRI",
-      "change_pct": -3.25,
-      "open": 1224.0,
-      "high": 1224.0,
-      "low": 1168.0,
-      "cmp": 1180.3,
-      "volume": 491777
+      "symbol": "PNBHOUSING",
+      "change_pct": -2.5,
+      "open": 1161.5,
+      "high": 1161.5,
+      "low": 1120.8,
+      "cmp": 1131.0,
+      "volume": 448664
     },
     {
-      "symbol": "VMM",
-      "change_pct": -3.14,
-      "open": 97.79,
-      "high": 97.79,
-      "low": 93.67,
-      "cmp": 94.1,
-      "volume": 2964780
+      "symbol": "BANDHANBNK",
+      "change_pct": -2.39,
+      "open": 166.4,
+      "high": 166.4,
+      "low": 160.25,
+      "cmp": 161.5,
+      "volume": 4181424
     },
     {
-      "symbol": "LTM",
-      "change_pct": -3.04,
-      "open": 4339.4,
-      "high": 4339.4,
-      "low": 4202.0,
-      "cmp": 4232.5,
-      "volume": 238375
+      "symbol": "GRASIM",
+      "change_pct": -2.38,
+      "open": 3129.2,
+      "high": 3129.2,
+      "low": 3037.8,
+      "cmp": 3037.8,
+      "volume": 722732
     },
     {
-      "symbol": "KPITTECH",
-      "change_pct": -2.41,
-      "open": 526.7,
-      "high": 526.7,
-      "low": 515.25,
-      "cmp": 516.2,
-      "volume": 437779
+      "symbol": "INDHOTEL",
+      "change_pct": -2.07,
+      "open": 921.0,
+      "high": 921.0,
+      "low": 893.05,
+      "cmp": 901.9,
+      "volume": 4000013
     },
     {
-      "symbol": "IREDA",
-      "change_pct": -2.18,
-      "open": 126.49,
-      "high": 126.49,
-      "low": 123.6,
-      "cmp": 123.85,
-      "volume": 1945637
+      "symbol": "COLPAL",
+      "change_pct": -1.14,
+      "open": 1769.0,
+      "high": 1769.0,
+      "low": 1731.0,
+      "cmp": 1740.0,
+      "volume": 285559
     },
     {
-      "symbol": "VEDL",
-      "change_pct": -2.17,
-      "open": 241.87,
-      "high": 241.87,
-      "low": 235.71,
-      "cmp": 238.23,
-      "volume": 9707555
+      "symbol": "MFSL",
+      "change_pct": -1.1,
+      "open": 1399.3,
+      "high": 1399.3,
+      "low": 1367.4,
+      "cmp": 1371.8,
+      "volume": 574985
     },
     {
-      "symbol": "ASTRAL",
-      "change_pct": -2.04,
-      "open": 1262.0,
-      "high": 1262.0,
-      "low": 1246.1,
-      "cmp": 1252.3,
-      "volume": 380639
+      "symbol": "SAIL",
+      "change_pct": -1.02,
+      "open": 162.5,
+      "high": 162.5,
+      "low": 157.75,
+      "cmp": 160.0,
+      "volume": 11356666
     },
     {
-      "symbol": "INDUSTOWER",
-      "change_pct": -2.02,
-      "open": 385.95,
-      "high": 385.95,
-      "low": 375.65,
-      "cmp": 378.65,
-      "volume": 4764315
+      "symbol": "BOSCHLTD",
+      "change_pct": -0.73,
+      "open": 54200.0,
+      "high": 54200.0,
+      "low": 53240.0,
+      "cmp": 53415.0,
+      "volume": 31063
     },
     {
-      "symbol": "INDUSINDBK",
-      "change_pct": -2.0,
-      "open": 959.0,
-      "high": 959.0,
-      "low": 938.2,
-      "cmp": 941.85,
-      "volume": 1220630
+      "symbol": "BRITANNIA",
+      "change_pct": -0.71,
+      "open": 4899.4,
+      "high": 4899.4,
+      "low": 4802.5,
+      "cmp": 4835.6,
+      "volume": 399677
     }
   ]
 }
