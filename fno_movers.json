@@ -1,11 +1,130 @@
 {
-  "date_ist": "10-Dec-2026",
-  "updated_ist": "10-Dec-2026 06:22:23 AM",
+  "date_ist": "11-Dec-2026",
+  "updated_ist": "11-Dec-2026 08:52:30 AM",
   "timezone": "Asia/Kolkata",
   "universe_size": 208,
-  "available": 1,
-  "eligible_open_low": 0,
-  "eligible_open_high": 0,
-  "gainers": [],
-  "losers": []
+  "available": 159,
+  "eligible_open_low": 4,
+  "eligible_open_high": 9,
+  "gainers": [
+    {
+      "symbol": "ABB",
+      "change_pct": 1.76,
+      "open": 7328.0,
+      "high": 7506.0,
+      "low": 7328.0,
+      "cmp": 7419.0,
+      "volume": 249762
+    },
+    {
+      "symbol": "GRASIM",
+      "change_pct": 1.02,
+      "open": 3116.0,
+      "high": 3230.0,
+      "low": 3116.0,
+      "cmp": 3171.1,
+      "volume": 904280
+    },
+    {
+      "symbol": "ALKEM",
+      "change_pct": 0.8,
+      "open": 5058.0,
+      "high": 5144.0,
+      "low": 5058.0,
+      "cmp": 5098.5,
+      "volume": 108206
+    },
+    {
+      "symbol": "EICHERMOT",
+      "change_pct": 0.28,
+      "open": 8190.0,
+      "high": 8269.0,
+      "low": 8190.0,
+      "cmp": 8252.0,
+      "volume": 226436
+    }
+  ],
+  "losers": [
+    {
+      "symbol": "AMBER",
+      "change_pct": -2.73,
+      "open": 6970.0,
+      "high": 6970.0,
+      "low": 6780.0,
+      "cmp": 6780.0,
+      "volume": 160002
+    },
+    {
+      "symbol": "HINDZINC",
+      "change_pct": -2.7,
+      "open": 550.0,
+      "high": 550.0,
+      "low": 540.7,
+      "cmp": 541.0,
+      "volume": 2808537
+    },
+    {
+      "symbol": "LICHSGFIN",
+      "change_pct": -2.51,
+      "open": 590.3,
+      "high": 590.3,
+      "low": 574.4,
+      "cmp": 575.5,
+      "volume": 2283419
+    },
+    {
+      "symbol": "SBICARD",
+      "change_pct": -2.31,
+      "open": 570.1,
+      "high": 570.1,
+      "low": 555.25,
+      "cmp": 556.85,
+      "volume": 2881561
+    },
+    {
+      "symbol": "INFY",
+      "change_pct": -1.98,
+      "open": 1238.9,
+      "high": 1238.9,
+      "low": 1222.2,
+      "cmp": 1228.0,
+      "volume": 8234536
+    },
+    {
+      "symbol": "IOC",
+      "change_pct": -1.94,
+      "open": 149.7,
+      "high": 149.7,
+      "low": 145.16,
+      "cmp": 145.87,
+      "volume": 8461997
+    },
+    {
+      "symbol": "POWERGRID",
+      "change_pct": -1.9,
+      "open": 271.0,
+      "high": 271.0,
+      "low": 263.05,
+      "cmp": 263.9,
+      "volume": 19069975
+    },
+    {
+      "symbol": "COFORGE",
+      "change_pct": -1.89,
+      "open": 2282.0,
+      "high": 2282.0,
+      "low": 2203.1,
+      "cmp": 2235.0,
+      "volume": 2564248
+    },
+    {
+      "symbol": "ETERNAL",
+      "change_pct": 1.07,
+      "open": 410.0,
+      "high": 410.0,
+      "low": 402.0,
+      "cmp": 406.65,
+      "volume": 33642003
+    }
+  ]
 }
